@@ -1,4 +1,11 @@
 
+
+---
+
+- [gustar like sentences](./../verbs/quedar/gustar-like.md)
+
+---
+
 - [verb log](./../verbs/log.md)
 - [acordarse](./../verbs/acordarse.md)
 - [butterfly 40 expressions](https://www.youtube.com/watch?v=iV8jHTP2lcw)
