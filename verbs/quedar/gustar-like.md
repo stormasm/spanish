@@ -1,3 +1,31 @@
+
+### gustar-like
+
+- me encantan los tacos al pastor
+- a ella le fascina la historia
+- te interesa este libro
+- nos molesta el ruido
+
+- me aburren las reuniones largas
+- les preocupa el clima
+- me sorprendió tu llamada
+- me duelen los pies
+
+- qué te parece la idea
+- no me importa
+- me cuesta madrugar
+- nos conviene salir temprano
+
+- me cae muy bien tu amigo
+- me faltan 10 pesos
+- nos hace falta más tiempo
+
+- te sobra comida
+- con un café me basta
+- ahora te toca a ti
+
+### gustar-like details
+
 Spanish has dozens of verbs that follow the **gustar** blueprint: \[indirect object pronoun: me, te, le, nos, os, les\] \+ \[verb conjugated to the thing\] \+ \[subject\]. Grouping them by everyday function makes them easy to absorb.
 
 ### 
