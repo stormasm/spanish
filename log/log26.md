@@ -12,9 +12,6 @@
 - me podria dar
 - me das
 - [real fast spanish: patterns are the key to learning 2:35](https://www.youtube.com/watch?v=cOswX2AmTmU)
-
----
-
 - [gustar like sentences](./../verbs/quedar/gustar-like.md)
 
 ---
