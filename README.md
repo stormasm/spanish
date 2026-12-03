@@ -1,7 +1,7 @@
 
 If you want to learn a language just...
 
-### immerse yourself in it.
+### immerse yourself in it
 
 - read a lot
 - listen a lot
