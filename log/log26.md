@@ -1,6 +1,11 @@
 
 ---
 
+- me duele la cabeza - my head hurts
+- me lavo las manos - I wash my hands
+
+---
+
 - me pones 8 tortillas de maiz - can I have 8 corn tortillas
 - me podria dar
 - me das
