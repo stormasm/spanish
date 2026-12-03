@@ -1,4 +1,10 @@
 
+---
+
+- me pones 8 tortillas de maiz - can I have 8 corn tortillas
+- me podria dar
+- me das
+- [ref at 2:35](https://www.youtube.com/watch?v=cOswX2AmTmU)
 
 ---
 
