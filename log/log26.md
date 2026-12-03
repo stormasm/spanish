@@ -1,8 +1,10 @@
 
 ---
 
+- me encantan tus ojos - I love your eyes
 - me duele la cabeza - my head hurts
 - me lavo las manos - I wash my hands
+- mira mis manos - Look at my hands
 
 ---
 
