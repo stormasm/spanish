@@ -1,4 +1,15 @@
 
+If you want to learn a language just...
+
+### immerse yourself in it.
+
+- read a lot
+- listen a lot
+- watch a lot
+- [ref at 4:20](https://www.youtube.com/watch?v=4URFWAOaL64)
+
+---
+
 - encantado de conocerle - nice to meet you
 - de donde vienes - where do you come from
 - de donde eres - where are you from
