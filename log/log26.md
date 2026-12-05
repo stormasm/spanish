@@ -1,6 +1,15 @@
 
 ---
 
+- me parece bien - that seems fine to me
+- me parece perfecto - that seems perfect to me
+- me parece muy bien - that seems very good to me
+- un rato - awhile
+- un rato más - a little while longer
+- un rato después - a while later
+
+---
+
 - Llevo 25 años estudiando español.
 - [butterfly spanish](https://www.youtube.com/watch?v=JlHpbKf4JEU)
 
