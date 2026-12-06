@@ -1,6 +1,14 @@
 
 ---
 
+- fuiste a comer tacos - did you go
+- saliste con tus amigos - did you go out
+- viste a juan - did you see juan
+- qué hiciste ayer - what did you do
+- [butterfly](https://www.youtube.com/watch?v=lYp3WO7HEtk)
+
+---
+
 - hoy aprendí una palabra nueva
 - sustantivo = noun
 
