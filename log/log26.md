@@ -1,7 +1,15 @@
 
+---
+
+- hoy aprendí una palabra nueva
+- sustantivo = noun
 
 ---
 
+- me hace falta tiempo = me falta tiempo
+- me hace falta = me falta
+- me falta + sustantivo o verbo en infinitivo
+- [note2612](https://github.com/stormasm/spanish/blob/main/gemini/notes2612.md#me-falta-versus-me-hace-falta)
 - me hace falta más tiempo para hacer todo lo que quiero hacer - I need more time to do everything I want to do
 - [holaspanish: STOP saying ❌ “Yo necesito” ❌ in Spanish (and what to say instead)](https://www.youtube.com/watch?v=htZPEqGrzik)
 
