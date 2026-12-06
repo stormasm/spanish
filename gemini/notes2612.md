@@ -63,6 +63,8 @@ Both translate to **"We need more time,"** and they are often interchangeable in
 | ***(Nosotros) necesitamos más tiempo*** | **The people** (*we* need it) | Direct, active, personal; adding *nosotros* emphasizes "we specifically." |
 | ***Nos hace falta más tiempo*** | **The missing thing** (*more time* is lacking to us) | Situational, objective, slightly softer and more idiomatic in daily speech. |
 
+---
+
 ### me falta versus me hace falta
 
 Yes, **"me hace falta tiempo"** and **"me falta tiempo"** mean essentially the same thing: **"I lack time"** or **"I don't have enough time"** (literally, "time is lacking/needed for me"). Both are completely natural in everyday Spanish.
