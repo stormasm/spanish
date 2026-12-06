@@ -1,4 +1,10 @@
 
+
+---
+
+- me hace falta más tiempo para hacer todo lo que quiero hacer - I need more time to do everything I want to do
+- [holaspanish: STOP saying ❌ “Yo necesito” ❌ in Spanish (and what to say instead)](https://www.youtube.com/watch?v=htZPEqGrzik)
+
 ---
 
 - me parece bien - that seems fine to me
