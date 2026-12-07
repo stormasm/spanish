@@ -1,6 +1,10 @@
 
 ---
 
+- Pasé mucho tiempo de mi vida estudiando - I spent a lot of time in my life studying.
+
+---
+
 - fuiste a comer tacos - did you go
 - saliste con tus amigos - did you go out
 - viste a juan - did you see juan
