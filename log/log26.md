@@ -71,6 +71,9 @@
 
 - [que no te olvide is in the subjunctive](https://github.com/stormasm/spanish/blob/main/grammar/subjunctive/que.md)
 - [irse - ya me voy - I am leaving](https://github.com/stormasm/spanish/blob/main/grammar/irse.md)
+- ya me voy a dormir - I am off to bed
+- ya me voy a trabajar - I am going to work now
+- ya voy - I am coming - I am on my way - Be right there
 
 ---
 
