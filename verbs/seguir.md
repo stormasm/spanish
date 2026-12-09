@@ -15,4 +15,6 @@ Other everyday examples of this pattern:
 * **Sigo aprendiendo** — I'm still learning / I keep learning
 * **Sigo esperando** — I'm still waiting
 
+---
 
+- [ref from hola spanish at 2:15](https://www.youtube.com/watch?v=6l0SPvzV9iw)

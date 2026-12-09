@@ -1,4 +1,6 @@
 
+- sigo descubriendo nuevas cosas - I am still discovering new things - [hola spanish](./../verbs/seguir.md)
+
 ---
 
 - Pasé mucho tiempo de mi vida estudiando - I spent a lot of time in my life studying.
