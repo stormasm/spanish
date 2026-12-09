@@ -1,6 +1,14 @@
 
 ---
 
+- [spanish by gala: Speak Spanish At Native Speed](https://www.youtube.com/watch?v=PO819LlVb9w)
+
+---
+
+- [Real Fast Spanish: How to Quickly Improve Your Spanish Speaking Skills](https://www.youtube.com/watch?v=IYHM1n9ip78)
+
+---
+
 - [Andrea la Mexicana: Learn Spanish while walking in Mexico](https://www.youtube.com/watch?v=hLFfEqSEEJ8)
 
 ---
