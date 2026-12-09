@@ -1,4 +1,10 @@
 
+---
+
+- [Andrea la Mexicana: Learn Spanish while walking in Mexico](https://www.youtube.com/watch?v=hLFfEqSEEJ8)
+
+---
+
 - sigo descubriendo nuevas cosas - I am still discovering new things - [seguir y hola spanish](./../verbs/seguir.md)
 - No paro de descubrir cosas nuevas - I do not stop discovering new things
 
