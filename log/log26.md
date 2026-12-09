@@ -1,5 +1,5 @@
 
-- sigo descubriendo nuevas cosas - I am still discovering new things - [hola spanish](./../verbs/seguir.md)
+- sigo descubriendo nuevas cosas - I am still discovering new things - [seguir y hola spanish](./../verbs/seguir.md)
 
 ---
 
