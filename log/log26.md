@@ -1,5 +1,6 @@
 
 - sigo descubriendo nuevas cosas - I am still discovering new things - [seguir y hola spanish](./../verbs/seguir.md)
+- No paro de descubrir cosas nuevas - I do not stop discovering new things
 
 ---
 
