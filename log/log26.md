@@ -1,6 +1,10 @@
 
 ---
 
+- [nos vamos a mojar con la lluvia](https://github.com/stormasm/spanish/blob/main/gemini/notes2612.md#mojar-vs-mojarse) - we are going to get wet from the rain
+
+---
+
 - [spanish by gala: Speak Spanish At Native Speed](https://www.youtube.com/watch?v=PO819LlVb9w)
 
 ---
