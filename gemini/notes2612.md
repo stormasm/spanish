@@ -1,4 +1,18 @@
 
+### mojar vs mojarse
+
+Neither of those sentences is quite right in Spanish, though they are very close! To mean "we are going to get wet," you need to make the verb reflexive (**mojarse**), and you use the preposition **con** (or **en**) for the rain.
+
+Here is the natural way to say it:
+
+#### Natural Everyday Phrasing
+
+**Nos vamos a mojar con la lluvia.**
+
+* **Reflexive pronoun (`nos`):** Without `nos`, *mojar* means "to wet [something else]" (leaving the sentence incomplete, as if you're going to wet an object). Adding `nos` (*mojarse*) changes the meaning to "to get ourselves wet."
+* **Pronoun placement:** You can put `nos` before the conjugated verb (**Nos vamos a mojar**) or attach it to the end of the infinitive (**Vamos a mojarnos**)—both sound completely natural.
+* **Preposition (`con` vs. `de`):** **Con** ("with") is the standard preposition to show what is getting you wet. **De** ("of/from") is not used with *mojarse* in this context. You can also say *en la lluvia* ("in the rain").
+
 ### How to say years in Spanish
 
 In Spanish, years are always read as complete numbers (never split in half), and full dates follow a strict **day + *de* + month + *de* + year** structure.
