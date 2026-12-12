@@ -1,4 +1,26 @@
 
+---
+
+Assuming you mean **qué** ("what") vs. **por qué** ("why")—with a small typo in *pro*—both are Spanish question words, and their meanings don't overlap:
+
+| Word | Meaning | Example |
+| --- | --- | --- |
+| **Qué** | **What** (or *which* before a noun) | *¿**Qué** quieres comer?* (What do you want to eat?) |
+| **Por qué** | **Why** (literally "for what") | *¿**Por qué** estás aquí?* (Why are you here?) |
+
+---
+
+### Bonus: The 4 "Porques" in Spanish
+
+Because *por qué* sounds identical to three other Spanish words, they are easy to mix up in writing:
+
+1. **Por qué** *(two words, with an accent)* = **Why** — Used in direct or indirect questions (*¿Por qué lloras?* — Why are you crying?).
+2. **Porque** *(one word, no accent)* = **Because** — Used to answer a question (*Lloro porque estoy triste.* — I'm crying because I'm sad).
+3. **El porqué** *(one word, with an accent, used with "el" or "un")* = **The reason** — Functions as a noun (*No entiendo el porqué.* — I don't understand the reason).
+4. **Por que** *(two words, no accent)* = **For which / that** — Formal or literary, used when a verb requires the preposition *por* (*Esa es la razón por que vine.* — That is the reason why/for which I came).
+
+---
+
 ### mojar vs mojarse
 
 Neither of those sentences is quite right in Spanish, though they are very close! To mean "we are going to get wet," you need to make the verb reflexive (**mojarse**), and you use the preposition **con** (or **en**) for the rain.
@@ -12,6 +34,8 @@ Here is the natural way to say it:
 * **Reflexive pronoun (`nos`):** Without `nos`, *mojar* means "to wet [something else]" (leaving the sentence incomplete, as if you're going to wet an object). Adding `nos` (*mojarse*) changes the meaning to "to get ourselves wet."
 * **Pronoun placement:** You can put `nos` before the conjugated verb (**Nos vamos a mojar**) or attach it to the end of the infinitive (**Vamos a mojarnos**)—both sound completely natural.
 * **Preposition (`con` vs. `de`):** **Con** ("with") is the standard preposition to show what is getting you wet. **De** ("of/from") is not used with *mojarse* in this context. You can also say *en la lluvia* ("in the rain").
+
+---
 
 ### How to say years in Spanish
 
