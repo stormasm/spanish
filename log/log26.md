@@ -1,6 +1,12 @@
 
+
 ---
 
+- bueno, quiero hablar contigo sobre lo que pasó ayer - well, I want to talk with you about what happened yesterday
+
+---
+
+- vamos a mojarnos en la lluvia
 - [nos vamos a mojar con la lluvia](https://github.com/stormasm/spanish/blob/main/gemini/notes2612.md#mojar-vs-mojarse) - we are going to get wet from the rain
 
 ---
