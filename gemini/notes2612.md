@@ -14,7 +14,9 @@ Assuming you mean **qué** ("what") vs. **por qué** ("why")—with a small typo
 
 * **Example:** *¿**Por qué**?* (Why?) / *¿**Por qué** no?* (Why not?)
 
-*(Note: It is always written as two words with an accent on the **é** when asking a question—either directly with question marks or indirectly, like "No sé **por qué** lo hizo" / "I don't know why he did it.")*
+*(Note: It is always written as two words with an accent on the **é** when asking a question—either directly with question marks or indirectly, like 
+    
+- No sé **por qué** lo hizo - I don't know why he did it
 
 ---
 
