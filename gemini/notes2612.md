@@ -1,6 +1,27 @@
 
 ---
 
+Yes, for most words—specifically, **any word ending in a vowel, *n*, or *s*** places its natural stress on the next-to-last (penultimate) syllable by default.
+
+Spanish pronunciation follows two predictable default stress rules when a word does not have a written accent mark (*tilde*):
+
+1. **Ends in a vowel (*a, e, i, o, u*), *n*, or *s* → Stress the next-to-last syllable.**
+* *ca-**sa*** (house)
+* *ha-**blan*** (they speak)
+* *li-**bros*** (books)
+* *za-**pa**-tos* (shoes)
+
+2. **Ends in any other consonant (besides *n* or *s*) → Stress the last syllable.**
+* *es-pa-**ñol*** (Spanish)
+* *ha-**blar*** (to speak)
+* *ciu-**dad*** (city)
+* *re-**loj*** (watch/clock)
+
+**When you see a written accent mark (`á, é, í, ó, ú`):**
+It acts as a signal that the word **breaks** one of the two rules above. For example, *canción* (song) ends in *n*, so it should default to the next-to-last syllable (*CAN-cion*), but the written accent forces the stress onto the last syllable (*can-CIÓN*). Similarly, *árbol* (tree) ends in *l*, so it should stress the last syllable (*ar-BOL*), but the written accent moves it to the next-to-last (*ÁR-bol*).
+
+---
+
 The mark above the **n** in *Español* is called a **tilde** (pronounced *TIL-duh* in English, or *TEEL-deh* in Spanish).
 
 In Spanish, it is also commonly referred to as **la virgulilla** (*veer-goo-LEE-yah*), though *tilde* is the standard term used in both languages.
