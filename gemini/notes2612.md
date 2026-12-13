@@ -1,6 +1,18 @@
 
 ---
 
+The mark above the **n** in *Español* is called a **tilde** (pronounced *TIL-duh* in English, or *TEEL-deh* in Spanish).
+
+In Spanish, it is also commonly referred to as **la virgulilla** (*veer-goo-LEE-yah*), though *tilde* is the standard term used in both languages.
+
+A few quick facts about it:
+
+* **Separate letter:** In the Spanish alphabet, **ñ** (*eñe*) is considered its own distinct letter, not just an **n** with an accent.
+* **Pronunciation:** It changes the sound from a standard "n" to a "ny" sound, similar to the *ni* in "onion" or the *gn* in "lasagna" (*es-pah-NYOL*).
+* **Origin:** It started in the Middle Ages as a shorthand used by scribes—instead of writing a double **nn** (as in the Latin *annus* for year), they wrote one **n** with a tiny second **n** on top, which eventually flattened into the wavy line used today.
+
+---
+
 Assuming you mean **qué** ("what") vs. **por qué** ("why")—with a small typo in *pro*—both are Spanish question words, and their meanings don't overlap:
 
 | Word | Meaning | Example |
