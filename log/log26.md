@@ -2,6 +2,14 @@
 
 ---
 
+- Excellent ! [Butterfly lesson on using verbs in the past tense in the context of ya y todavía no](https://www.youtube.com/watch?v=cHzwiw_OrBo)
+
+---
+
+- La campana sonó al mediodía - The bell rang at noon
+
+---
+
 - bueno, quiero hablar contigo sobre lo que pasó ayer - well, I want to talk with you about what happened yesterday
 
 ---
