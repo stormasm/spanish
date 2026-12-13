@@ -1,7 +1,9 @@
 
 ### sheet december 2026
 
+- vamos a mojarnos en la lluvia
 - me siento contento - I feel happy
+- estaba pensando en lo que me dijiste
 - quiero hablar contigo sobre lo que pasó ayer
 - sigo descubriendo nuevas cosas - still discovering new things
 - pasé mucho tiempo de mi vida estudiando
@@ -33,6 +35,8 @@
 
 ---
 
+- ya voy - I am coming
+- ya me voy - I am leaving
 - me quedo - I am staying
 - me quedo dormido - I fall asleep
 - me quedo aqui - I am staying here
