@@ -1,5 +1,7 @@
 
 
+- Tenemos suficiente leña para sobrevivir el invierno - We have enough firewood to survive the winter.
+
 ---
 
 - Excellent ! [Butterfly lesson on using verbs in the past tense in the context of ya y todavía no](https://www.youtube.com/watch?v=cHzwiw_OrBo)
