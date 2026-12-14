@@ -47,3 +47,11 @@
 - me parace bien - perfecto - muy bien
 
 ---
+
+- me cuesta estudiar hoy
+- me está costando estudiar hoy
+- me resulta dificil estudiar hoy
+- I am finding it hard / difficult to study today
+
+---
+
