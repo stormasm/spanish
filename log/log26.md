@@ -1,6 +1,7 @@
 
 ---
 
+- [Qroo Paul](https://www.youtube.com/watch?v=PnFmiQZlLkM)
 - [Butterfly: probar, intentar, tratar de](https://www.youtube.com/watch?v=gG7ND1x2H24)
 
 ---
