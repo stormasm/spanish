@@ -1,4 +1,11 @@
 
+---
+
+- [Butterfly: probar, intentar, tratar de](https://www.youtube.com/watch?v=gG7ND1x2H24)
+
+---
+
+- [Butterfly Spanish Verb Category](https://www.youtube.com/playlist?list=PLkjyx6Il3YUZlnm7Y1CzL3nwh6JJcxEfW)
 
 ---
 
