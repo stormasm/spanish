@@ -1,4 +1,8 @@
 
+- vamos a repasar todo lo que hemos aprendido.
+- repasemos todo lo que hemos aprendido
+- Let's review everything we have learned.
+
 ---
 
 - [Qroo Paul](https://www.youtube.com/watch?v=PnFmiQZlLkM)
