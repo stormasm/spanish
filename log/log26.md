@@ -2,6 +2,7 @@
 - vamos a repasar todo lo que hemos aprendido.
 - repasemos todo lo que hemos aprendido
 - Let's review everything we have learned.
+- [repasemos is imperative](./../grammar/imperative.md)
 
 ---
 
