@@ -2,6 +2,9 @@
 
 ---
 
+- [5 ways to use faltar](https://www.youtube.com/watch?v=10ell13xo18)
+- [shoulda, coulda, woulda](https://www.youtube.com/watch?v=gqH_8TsvZeU)
+- [Hace Falta Finally Makes Sense](https://www.youtube.com/watch?v=_KN1_Jba68E)
 - [Butterfly: Magic Bullet on Reflexive Verbs](https://www.youtube.com/watch?v=TnFLuQPPoYg)
 
 ---
