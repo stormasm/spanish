@@ -1,5 +1,8 @@
 
 
+- [acabar + gerund](https://github.com/stormasm/spanish/blob/main/gemini/notes2612.md)
+
+---
 
 - nos faltan dos jugadores para el partido de fútbol - we still need two players for the soccer match
 - me falta la confianza para empezar clases de baile - I lack the confidence to start dance classes
