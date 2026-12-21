@@ -1,6 +1,6 @@
 
 
-- [acabar + gerund](https://github.com/stormasm/spanish/blob/main/gemini/notes2612.md)
+- [acabar + gerund](https://github.com/stormasm/spanish/blob/main/gemini/notes2612.md) - Using acabar before a gerund (-ando / -iendo) adds the nuance of an outcome that happens eventually, unexpectedly, or as the end result of a situation.
 
 ---
 
