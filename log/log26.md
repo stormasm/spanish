@@ -1,8 +1,18 @@
 
 
+
+- nos faltan dos jugadores para el partido de fútbol - we still need two players for the soccer match
+- me falta la confianza para empezar clases de baile - I lack the confidence to start dance classes
+
+##### miss somthing like missing an event or an appointment
+- no puedo faltar a clase ni una vez más - I can not miss class again
+- por la tormenta acabé faltando a mi cita con el doctor
+- ella no se despertó a tiempo y faltó al trabajo - she did not wake up on time and missed work
+- falté a mi clase de español - me perdí mi clase de español
+- [5 ways to use faltar](https://www.youtube.com/watch?v=10ell13xo18)
+
 ---
 
-- [5 ways to use faltar](https://www.youtube.com/watch?v=10ell13xo18)
 - [shoulda, coulda, woulda](https://www.youtube.com/watch?v=gqH_8TsvZeU)
 - [Hace Falta Finally Makes Sense](https://www.youtube.com/watch?v=_KN1_Jba68E)
 - [Butterfly: Magic Bullet on Reflexive Verbs](https://www.youtube.com/watch?v=TnFLuQPPoYg)
