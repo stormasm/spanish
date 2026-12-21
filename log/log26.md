@@ -1,4 +1,14 @@
 
+
+- dejé el libro sobre la mesa - I left the book on the table
+- mario fumaba mucho - mario used to smoke a lot
+- mario fumó mucho - mario smoked a lot
+- mario ya no fumo - mario no longer smokes - does not smoke anymore
+- mario dejó de fumar - mario stopped smoking
+- [butterfly: dejar](https://www.youtube.com/watch?v=rZlgsB2Jj3w)
+
+---
+
 - vamos a repasar todo lo que hemos aprendido.
 - repasemos todo lo que hemos aprendido
 - Let's review everything we have learned.
