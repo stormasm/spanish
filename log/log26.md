@@ -6,6 +6,7 @@
 
 ##### miss somthing like missing an event or an appointment
 - no puedo faltar a clase ni una vez más - I can not miss class again
+- no puedo faltar a clase otra vez - I can not miss class again
 - por la tormenta acabé faltando a mi cita con el doctor
 - ella no se despertó a tiempo y faltó al trabajo - she did not wake up on time and missed work
 - falté a mi clase de español - me perdí mi clase de español

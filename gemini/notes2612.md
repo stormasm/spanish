@@ -1,4 +1,60 @@
 
+
+### acabar faltando
+
+First, a quick spelling note: the verb is spelled ***acabar*** (not *acaber*), and **acabar + gerund** (*faltando*) is a very natural, everyday Spanish verbal periphrasis.
+
+**Acabar faltando** means *"to end up missing," "to end up running short of,"* or *"to end up being absent from"* (depending on how *faltar* is used). Using *acabar* before a gerund (`-ando` / `-iendo`) adds the nuance of an outcome that happens eventually, unexpectedly, or as the end result of a situation.
+
+### Main Meanings & Examples
+
+* **To end up missing or running out (lack/scarcity):** When something isn't enough or disappears before you finish.
+* *Si no compramos más hielo, va a **acabar faltando**.* ("If we don't buy more ice, we're going to end up running out.")
+* *A veces **acaban faltando** piezas cuando armas un mueble.* ("Sometimes pieces end up missing when you put furniture together.")
+
+
+* **To end up being absent / skipping (class, work, appointments):** When a person doesn't show up.
+* *Si te quedas hasta tarde todos los días, vas a **acabar faltando** al trabajo.* ("If you stay up late every day, you're going to end up missing work.")
+
+
+
+### Is It Common?
+
+**Yes—both parts are very common**, though *acabar + gerund* is slightly more expressive than simply saying *faltar*.
+
+* **Everyday speech:** Native speakers use *acabar + gerund* constantly to describe unintended consequences (*acabar perdiendo*, *acabar diciendo*, *acabar faltando*).
+* **Simpler alternative:** If you just want to state a plain fact without the "end up / eventually" nuance, people often use *faltar* on its own (*van a faltar sillas* — "there are going to be chairs missing") or *terminar faltando*.
+
+---
+
+### Examples of acabar faltando
+
+The most common **acabar + gerund** (`-ando` / `-iendo`) phrases express an outcome that happens eventually, unexpectedly, or as the result of a process—similar to *"end up [doing]"* in English. In everyday Spanish, **terminar + gerund** works almost identically and is often interchangeable.
+
+### Everyday *Acabar + Gerund* Phrases
+
+| Phrase | Meaning in Context | Example |
+| --- | --- | --- |
+| ***Acabar diciendo*** | End up saying / blurting out | *Al final **acabó diciendo** la verdad.* ("In the end, he ended up telling the truth.") |
+| ***Acabar haciendo*** | End up doing | *No quería ir, pero **acabé haciéndolo**.* ("I didn't want to go, but I ended up doing it.") |
+| ***Acabar pasando*** | End up happening | *Si sigues así, **va a acabar pasando** algo.* ("If you keep going like that, something's going to end up happening.") |
+| ***Acabar pagando*** | End up paying (often figuratively) | *Por no revisar el contrato, **acabamos pagando** más.* ("For not checking the contract, we ended up paying more.") |
+| ***Acabar perdiendo*** | End up losing | *Jugaron bien, pero **acabaron perdiendo**.* ("They played well, but they ended up losing.") |
+| ***Acabar saliendo*** | End up turning out / coming out | *Todo **acabó saliendo** bien.* ("Everything ended up turning out well.") |
+| ***Acabar comprando*** | End up buying | *Fui solo a mirar y **acabé comprando** dos camisas.* ("I only went to look and ended up buying two shirts.") |
+| ***Acabar siendo*** | End up becoming / being | *Lo que empezó como broma **acabó siendo** verdad.* ("What started as a joke ended up being true.") |
+| ***Acabar quedándose*** | End up staying | *Llovía tanto que **acabaron quedándose** a cenar.* ("It was raining so hard that they ended up staying for dinner.") |
+| ***Acabar cansándose*** | End up getting tired | *Si corres tan rápido al principio, **acabas cansándote**.* ("If you run so fast at the start, you end up getting tired.") |
+
+---
+
+### Quick Usage Notes
+
+* **Conjugate *acabar*, keep the gerund fixed:** Only *acabar* changes for tense, mood, and subject (*acabo*, *acabó*, *acabamos*, *van a acabar*). The gerund stays unchanged.
+* **Pronoun placement:** With conjugated *acabar*, pronouns go before *acabar* (*me acabó diciendo*). With an infinitive or gerund, pronouns can attach to the end (*va a acabar diciéndolo* or *lo va a acabar diciendo*).
+* ***Acabar* vs. *terminar*:** Both work across almost all of these examples (*terminó saliendo bien*, *acabó saliendo bien*). *Acabar* can also mean *"to finish"* when followed by ***de + infinitive*** (*acabo de llegar* = "I just arrived"), which is a separate structure from *acabar + gerund*.
+
+
 ---
 
 Yes, for most words—specifically, **any word ending in a vowel, *n*, or *s*** places its natural stress on the next-to-last (penultimate) syllable by default.
