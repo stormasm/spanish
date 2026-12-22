@@ -4,6 +4,8 @@
 
 ---
 
+- me dejas un tijeras - can I borrow the scissors
+- tienes que dejar ir el pasado - you have to let go of the past
 - deja que las estaciones te recuerden que hay momentos para florecer y momentos para soltar
 - let the seasons remind you that there are times to bloom and times to let go
 - [Life Lessons I Wish I Had Learned Sooner](https://www.youtube.com/watch?v=UWR26vCOVrA)
