@@ -1,4 +1,9 @@
 
+- deja que las estaciones te recuerden que hay momentos para florecer y momentos para soltar
+- let the seasons remind you that there are times to bloom and times to let go
+- [Life Lessons I Wish I Had Learned Sooner](https://www.youtube.com/watch?v=UWR26vCOVrA)
+
+---
 
 - [acabar + gerund](https://github.com/stormasm/spanish/blob/main/gemini/notes2612.md) - Using acabar before a gerund (-ando / -iendo) adds the nuance of an outcome that happens eventually, unexpectedly, or as the end result of a situation.
 - [how to use faltar](./../grammar/faltar.md)
