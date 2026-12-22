@@ -11,7 +11,7 @@
 
 - déjame ayudarte con esas bolsas - let me help you with those bags
 - no hace falta - there is no need
-- hace falta cambiar estos neumaticos - these tires need to be changed 
+- hace falta cambiar estos llantas - these tires need to be changed 
 
 ##### to be left, or to remain
 
