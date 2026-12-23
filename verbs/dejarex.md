@@ -1,5 +1,15 @@
 
 
+### dejar
+
+- tienes que dejar ir el pasado - you have to let go of the past
+- tienes que dejar ir el miedo
+- me dejas un tijeras - can I borrow
+- dejé las llaves en la mesa - I left
+- dejó de fumar - he / she quit smoking
+
+---
+
 On its own, **dejar** is one of the most frequent, flexible verbs in Spanish. Its core ideas revolve around **leaving something behind, allowing something to happen, or stopping an action**, with exact meaning shaped by the grammar that follows it.
 
 ### Core Everyday Meanings

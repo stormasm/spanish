@@ -1,4 +1,15 @@
 
+### dejar
+
+- tienes que dejar ir el pasado - you have to let go of the past
+- tienes que dejar ir el miedo
+- me dejas un tijeras - can I borrow
+- dejé las llaves en la mesa - I left
+- dejó de fumar - he / she quit smoking
+- [ref](./../verbs/dejarex/md)
+
+---
+
 - [dejar](./../verbs/dejarex.md)
 - [soltar](./../verbs/soltarex.md)
 
