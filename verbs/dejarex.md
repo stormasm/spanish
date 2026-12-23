@@ -6,7 +6,7 @@
 - tienes que dejar ir el miedo
 - me dejas un tijeras - can I borrow
 - dejé las llaves en la mesa - I left
-- dejó de fumar - he / she quit smoking
+- dejó de fumar - he / she quit / stopped smoking
 
 ---
 
