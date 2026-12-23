@@ -6,7 +6,7 @@
 - me dejas un tijeras - can I borrow
 - dejé las llaves en la mesa - I left
 - dejó de fumar - he / she quit smoking
-- [ref](./../verbs/dejarex/md)
+- [ref](./../verbs/dejarex.md)
 
 ---
 
