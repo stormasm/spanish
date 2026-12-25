@@ -1,4 +1,10 @@
 
+- deja que los arboles te recuerden que los cosas buenas crecen despacio
+- let the trees remind you that good things grow slowly.
+- [life lessons I wish I had learned sooner](https://www.youtube.com/watch?v=UWR26vCOVrA)
+
+---
+
 - [verb quick list](./../verbs/verb26.md)
 - [llevar y daily musings](./../log/mexdaily26.md#llevar)
 
