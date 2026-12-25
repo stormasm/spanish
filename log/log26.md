@@ -1,4 +1,7 @@
 
+
+- soltar - to let go of - to loosen
+- momentos para soltar - moments for letting go
 - deja que los arboles te recuerden que los cosas buenas crecen despacio
 - let the trees remind you that good things grow slowly.
 - [life lessons I wish I had learned sooner](https://www.youtube.com/watch?v=UWR26vCOVrA)
