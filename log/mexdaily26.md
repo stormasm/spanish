@@ -15,7 +15,7 @@
 
 - soy afortunado de estar en mexico - I am fortunate to be in Mexico
 - tengo suerte de estar en mexico - I am lucky to be in Mexico
-- en qué parte de la tienda venden productos sin gluten
+- en qué parte de la tienda venden productos sin gluten - in what part of the store  do they sell gf items
 - quiero devolver este articulo - I want to return this item
 - qué debo hacer - what should I do
 
