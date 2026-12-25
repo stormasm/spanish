@@ -1,4 +1,9 @@
 
+- [verb quick list](./../verbs/verb26.md)
+- [llevar](./../log/mexdaily26.md#llevar)
+
+---
+
 - [butterfly: great video on reflexive verbs](https://www.youtube.com/watch?v=TnFLuQPPoYg)
 
 ---

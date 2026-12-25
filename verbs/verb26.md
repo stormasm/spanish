@@ -1,4 +1,14 @@
 
+### quick verb list
+
+- doy - di
+- caigo - caí
+- oigo - oí
+- veo - vi
+
+
+
+
 ### verb 26
 
 
