@@ -1,4 +1,18 @@
 
+### 12/25/2026
+
+#### llevar
+
+- este comida lleva harina de trigo - this food contains wheat flour.
+- cuánto tiempo llevas trabajando aquí - how long have you been working here ?
+- sabes adónde lleva esta calle - do you know where this street leads ?
+- todo lo que necesitas hacer es nada - all you need to do is nothing
+- nunca podré entender - así que creas que puedas - I will never be able to understand - so you think you can?
+- te veré esta tarde después del trabajo - I will see you this afternoon after work
+- cuanto tiempo dura el viaje en autobús - how long does the bus trip take?
+
+
+
 ### 3/31/2026
 
 - [possessive adjectives](./../grammar/possessive-adjectives.md)
