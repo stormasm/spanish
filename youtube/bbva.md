@@ -3,6 +3,8 @@
 - [all videos: aprendemos juntos mex](https://www.youtube.com/@AprendemosJuntos_mex/videos)
 
 ---
+- 26.12  [Cómo disfrutar del arte sin sentirte a prueba | Roberta Villarreal, divulgadora de historia del arte](https://www.youtube.com/watch?v=qW5YrGrvxP4)
+---
 - 26.11  [Qué mirar en un museo si no sabes de arte | Andrea Molina, historiadora del arte](https://www.youtube.com/watch?v=8fMVtkkN2pQ)
 ---
 - 26.11  [La paleontóloga que descubrió un tiranosaurio en México | Martha Aguillón, paleontóloga](https://www.youtube.com/watch?v=KakZBC3RQQM)
