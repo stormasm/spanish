@@ -3,14 +3,26 @@
 
 #### llevar
 
-- este comida lleva harina de trigo - this food contains wheat flour.
+- este comida lleva harina de trigo ? - does this food contains wheat flour.
 - cuánto tiempo llevas trabajando aquí - how long have you been working here ?
 - sabes adónde lleva esta calle - do you know where this street leads ?
 - todo lo que necesitas hacer es nada - all you need to do is nothing
 - nunca podré entender - así que creas que puedas - I will never be able to understand - so you think you can?
 - te veré esta tarde después del trabajo - I will see you this afternoon after work
-- cuanto tiempo dura el viaje en autobús - how long does the bus trip take?
+- cuanto tiempo dura el viaje en autobús a Puebla - how long does the bus trip take to Puebla
 
+#### daily musings
+
+- soy afortunado de estar en mexico - I am fortunate to be in Mexico
+- tengo suerte de estar en mexico - I am lucky to be in Mexico
+- en qué parte de la tienda venden productos sin gluten
+- quiero devolver este articulo - I want to return this item
+- qué debo hacer - what should I do
+
+#### decir
+
+- Ella me dijo que - she told me that
+- te dije que si - I told you yes
 
 
 ### 3/31/2026
