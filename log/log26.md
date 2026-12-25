@@ -1,6 +1,6 @@
 
 - [verb quick list](./../verbs/verb26.md)
-- [llevar](./../log/mexdaily26.md#llevar)
+- [llevar y daily musings](./../log/mexdaily26.md#llevar)
 
 ---
 

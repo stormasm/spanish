@@ -3,11 +3,19 @@
 
 - doy - di
 - caigo - caí
+- cierro - cerré
+- conozco - conocí
+- creo - creí
+- encuentro - encontré
+- estoy - estuve
 - oigo - oí
+- puedo - pude
+- quiero - quise
+- salgo - salí
+- sé - supe
+- siento - sentí
 - veo - vi
-
-
-
+- vuelvo - volví
 
 ### verb 26
 
