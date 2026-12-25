@@ -1,4 +1,7 @@
 
+- [gustar like](https://github.com/stormasm/spanish/blob/main/verbs/gustar/quedar/gustar-like.md)
+
+---
 
 - soltar - to let go of - to loosen
 - momentos para soltar - moments for letting go
