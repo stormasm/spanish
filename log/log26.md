@@ -3,6 +3,7 @@
 - Puedo alojarme en este hotel durante 2 semanas
 - Puedo quedarme en este hotel durante 2 semanas
 - [alojar vs quedar](./../gemini/notes2612.md/#quedar-vs-alojar)
+- [durante vs por](./../gemini/notes2612.md/#durante-vs-por)
 
 ---
 
