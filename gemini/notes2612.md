@@ -1,5 +1,27 @@
 
 
+### quedar vs alojar
+
+Both sentences mean **"Can I stay at this hotel for 2 weeks?"** and work in the same situation, but **alojarse** is slightly more formal and hotel-specific, while **quedarse** is more conversational and everyday.
+
+### Core Difference
+
+* **Alojarse** focuses on **lodging or accommodation**—checking in as a guest at a hotel, hostel, Airbnb, or rental. It sounds natural at a front desk or in travel writing.
+* **Quedarse** focuses on **staying in a place or remaining there** for a period of time. It is the most common, natural choice in everyday spoken Spanish for a hotel stay, visiting a friend, or staying in a city.
+
+### Quick Comparison
+
+| Aspect | *Puedo alojarme en este hotel...* | *Puedo quedarme en este hotel...* |
+| --- | --- | --- |
+| **Tone** | Slightly more formal or polite | Casual, everyday, natural |
+| **Focus** | Booking/lodging as a guest | Remaining/staying there |
+| **Best fit** | Hotel reception, travel inquiries, formal contexts | Everyday conversation, casual travel questions |
+
+### Usage Notes
+
+* In everyday speech, many native speakers say **Puedo quedarme en este hotel durante 2 semanas** (or simply **por dos semanas**) without thinking twice.
+* **Alojarse** is great when you want to sound a bit more polished or specifically refer to accommodation (for example, *¿Dónde te vas a alojar?* = "Where are you staying / lodging?").
+
 ### acabar faltando
 
 First, a quick spelling note: the verb is spelled ***acabar*** (not *acaber*), and **acabar + gerund** (*faltando*) is a very natural, everyday Spanish verbal periphrasis.
