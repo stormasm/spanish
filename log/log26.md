@@ -1,4 +1,11 @@
 
+
+- Puedo alojarme en este hotel durante 2 semanas
+- Puedo quedarme en este hotel durante 2 semanas
+- [alojar vs quedar](./../gemini/notes2612.md/#quedar-vs-alojar)
+
+---
+
 - [gustar like](https://github.com/stormasm/spanish/blob/main/verbs/gustar/quedar/gustar-like.md)
 
 ---
