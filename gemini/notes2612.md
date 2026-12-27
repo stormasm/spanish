@@ -21,7 +21,6 @@ In your sentence, note the small typo in **semanas** (spelled *semenas* in your 
 
 > *¿Puedo alojarme en este hotel durante dos semanas?*
 
-
 ### quedar vs alojar
 
 Both sentences mean **"Can I stay at this hotel for 2 weeks?"** and work in the same situation, but **alojarse** is slightly more formal and hotel-specific, while **quedarse** is more conversational and everyday.
