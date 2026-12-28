@@ -1,4 +1,8 @@
 
+- por lo tanto - therefore
+- por otro lado - on the other hand
+
+---
 
 - Puedo alojarme en este hotel durante 2 semanas
 - Puedo quedarme en este hotel durante 2 semanas
