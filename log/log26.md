@@ -1,4 +1,11 @@
 
+---
+
+- [butterfly: gustar](https://www.youtube.com/watch?v=BQOPSJ67fbQ)
+- [indirect personal / object pronouns](./../grammar/indirect-object-pronouns.md)
+
+---
+
 - por lo tanto - therefore
 - por otro lado - on the other hand
 
