@@ -151,6 +151,18 @@
 
 ---
 
+1. tener que + infinitive = to have to
+2. hay que + infinitive = it is necessary / important to
+3. deber + infinitive = must / should
+4. deber de + infinitive = must / probably 
+5. me hace falta = I need + noun or I need to + verb infinitve
+6. 
+
+
+
+
+---
+
 - me hace falta tiempo = me falta tiempo
 - me falta + sustantivo o verbo en infinitivo
 - [me hace falta = me falta](https://github.com/stormasm/spanish/blob/main/gemini/notes2612.md#me-falta-versus-me-hace-falta)
